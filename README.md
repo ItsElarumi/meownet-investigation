@@ -5,6 +5,17 @@
 **Research snapshot:** 16 December 2026
 **Repository:** https://github.com/ItsElarumi/meownet-investigation
 
+---
+
+## 🎬 WATCH THE DOCUMENTARY
+
+**The full MeowNet Investigation documentary:**
+
+[▶ Watch the documentary on YouTube](https://youtu.be/KPRIL9PNbuw)
+
+---
+
+
 > **Fuck the idea that players should simply accept whatever they are given.**
 >
 > Players trust software developers with their devices, accounts, personal information and time. That trust is not a blank cheque. It does not remove the right to ask questions, demand transparency or expect accountability.
