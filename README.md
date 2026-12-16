@@ -7,6 +7,16 @@
 
 ---
 
+## RESEARCH DOCUMENTS
+
+- [Investigation report](INVESTIGATION_REPORT.md) — consolidated findings, limitations and unanswered questions.
+- [Claims and evidence matrix](CLAIMS_AND_EVIDENCE.md) — proposition-by-proposition support and confidence.
+- [Investigation methodology](METHODOLOGY.md) — collection, evidence classification and research standards.
+- [Evidence integrity report](INTEGRITY_REPORT.md) — SHA-256 verification results and documented discrepancies.
+- [Detailed evidence index](EVIDENCE_INDEX.md) — repository evidence map and unresolved research questions.
+
+---
+
 ## 🎬 RELATED DOCUMENTARY
 
 A related documentary concerning MeowNet and the subject of this investigation.

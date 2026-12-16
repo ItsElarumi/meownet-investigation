@@ -288,3 +288,11 @@ production of that video.
 **Repository:** https://github.com/ItsElarumi/meownet-investigation
 **Main report and context:** [README](README.md)
 **Detailed evidence analysis:** [Consolidated evidence index](evidence/cookedasset/analysis/evidence_index_20261216.md)
+
+## 15. Investigation documents
+
+- [Investigation report](INVESTIGATION_REPORT.md) — consolidated public-facing report.
+- [Claims and evidence matrix](CLAIMS_AND_EVIDENCE.md) — evidence and limitations for individual propositions.
+- [Methodology](METHODOLOGY.md) — research and evidence-handling standards.
+- [Integrity report](INTEGRITY_REPORT.md) — checksum results and documented discrepancies.
+- [Main README](README.md) — project overview, context, right of reply and final position.
