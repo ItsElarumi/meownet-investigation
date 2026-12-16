@@ -7,11 +7,13 @@
 
 ---
 
-## 🎬 WATCH THE DOCUMENTARY
+## 🎬 RELATED DOCUMENTARY
 
-**The full MeowNet Investigation documentary:**
+A related documentary concerning MeowNet and the subject of this investigation.
 
 [▶ Watch the documentary on YouTube](https://youtu.be/KPRIL9PNbuw)
+
+**Attribution:** This video is independently published. Elarumi Research does not claim ownership, authorship or production of the documentary.
 
 ---
 
