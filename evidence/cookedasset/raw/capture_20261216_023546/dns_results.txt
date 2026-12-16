@@ -1,0 +1,155 @@
+===== ROOT A =====
+
+; <<>> DiG 9.20.31 <<>> @8.8.8.8 cookedasset.com A
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 55538
+;; flags: qr rd ra; QUERY: 1, ANSWER: 0, AUTHORITY: 1, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 512
+;; QUESTION SECTION:
+;cookedasset.com.		IN	A
+
+;; AUTHORITY SECTION:
+cookedasset.com.	1800	IN	SOA	benedict.ns.cloudflare.com. dns.cloudflare.com. 2421552626 10000 2400 604800 1800
+
+;; Query time: 64 msec
+;; SERVER: 8.8.8.8#53(8.8.8.8) (UDP)
+;; WHEN: Wed Dec 16 02:35:46 GMT 2026
+;; MSG SIZE  rcvd: 107
+
+===== ROOT AAAA =====
+
+; <<>> DiG 9.20.31 <<>> @8.8.8.8 cookedasset.com AAAA
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 31235
+;; flags: qr rd ra; QUERY: 1, ANSWER: 0, AUTHORITY: 1, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 512
+;; QUESTION SECTION:
+;cookedasset.com.		IN	AAAA
+
+;; AUTHORITY SECTION:
+cookedasset.com.	1633	IN	SOA	benedict.ns.cloudflare.com. dns.cloudflare.com. 2421552626 10000 2400 604800 1800
+
+;; Query time: 52 msec
+;; SERVER: 8.8.8.8#53(8.8.8.8) (UDP)
+;; WHEN: Wed Dec 16 02:35:46 GMT 2026
+;; MSG SIZE  rcvd: 107
+
+===== ROOT HTTPS =====
+
+; <<>> DiG 9.20.31 <<>> @8.8.8.8 cookedasset.com HTTPS
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 15688
+;; flags: qr rd ra; QUERY: 1, ANSWER: 0, AUTHORITY: 1, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 512
+;; QUESTION SECTION:
+;cookedasset.com.		IN	HTTPS
+
+;; AUTHORITY SECTION:
+cookedasset.com.	1567	IN	SOA	benedict.ns.cloudflare.com. dns.cloudflare.com. 2421552626 10000 2400 604800 1800
+
+;; Query time: 48 msec
+;; SERVER: 8.8.8.8#53(8.8.8.8) (UDP)
+;; WHEN: Wed Dec 16 02:35:46 GMT 2026
+;; MSG SIZE  rcvd: 107
+
+===== ROOT NS =====
+
+; <<>> DiG 9.20.31 <<>> @8.8.8.8 cookedasset.com NS
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 20795
+;; flags: qr rd ra; QUERY: 1, ANSWER: 2, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 512
+;; QUESTION SECTION:
+;cookedasset.com.		IN	NS
+
+;; ANSWER SECTION:
+cookedasset.com.	21600	IN	NS	benedict.ns.cloudflare.com.
+cookedasset.com.	21600	IN	NS	lana.ns.cloudflare.com.
+
+;; Query time: 56 msec
+;; SERVER: 8.8.8.8#53(8.8.8.8) (UDP)
+;; WHEN: Wed Dec 16 02:35:46 GMT 2026
+;; MSG SIZE  rcvd: 100
+
+===== LEGAL A =====
+
+; <<>> DiG 9.20.31 <<>> @8.8.8.8 legal.cookedasset.com A
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NXDOMAIN, id: 6584
+;; flags: qr rd ra; QUERY: 1, ANSWER: 0, AUTHORITY: 1, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 512
+;; QUESTION SECTION:
+;legal.cookedasset.com.		IN	A
+
+;; AUTHORITY SECTION:
+cookedasset.com.	1800	IN	SOA	benedict.ns.cloudflare.com. dns.cloudflare.com. 2421552626 10000 2400 604800 1800
+
+;; Query time: 128 msec
+;; SERVER: 8.8.8.8#53(8.8.8.8) (UDP)
+;; WHEN: Wed Dec 16 02:35:47 GMT 2026
+;; MSG SIZE  rcvd: 113
+
+===== LEGAL AAAA =====
+
+; <<>> DiG 9.20.31 <<>> @8.8.8.8 legal.cookedasset.com AAAA
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NXDOMAIN, id: 11518
+;; flags: qr rd ra; QUERY: 1, ANSWER: 0, AUTHORITY: 1, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 512
+;; QUESTION SECTION:
+;legal.cookedasset.com.		IN	AAAA
+
+;; AUTHORITY SECTION:
+cookedasset.com.	1800	IN	SOA	benedict.ns.cloudflare.com. dns.cloudflare.com. 2421552626 10000 2400 604800 1800
+
+;; Query time: 84 msec
+;; SERVER: 8.8.8.8#53(8.8.8.8) (UDP)
+;; WHEN: Wed Dec 16 02:35:47 GMT 2026
+;; MSG SIZE  rcvd: 113
+
+===== LEGAL CNAME =====
+
+; <<>> DiG 9.20.31 <<>> @8.8.8.8 legal.cookedasset.com CNAME
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NXDOMAIN, id: 63985
+;; flags: qr rd ra; QUERY: 1, ANSWER: 0, AUTHORITY: 1, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 512
+;; QUESTION SECTION:
+;legal.cookedasset.com.		IN	CNAME
+
+;; AUTHORITY SECTION:
+cookedasset.com.	1800	IN	SOA	benedict.ns.cloudflare.com. dns.cloudflare.com. 2421552626 10000 2400 604800 1800
+
+;; Query time: 164 msec
+;; SERVER: 8.8.8.8#53(8.8.8.8) (UDP)
+;; WHEN: Wed Dec 16 02:35:47 GMT 2026
+;; MSG SIZE  rcvd: 113
+

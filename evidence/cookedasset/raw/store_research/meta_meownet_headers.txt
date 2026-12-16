@@ -1,0 +1,47 @@
+HTTP/2 302 
+set-cookie: locale=nl_NL; expires=Wed, 23-Dec-2026 02:42:57 GMT; Max-Age=604800; path=/; domain=.www.meta.com; secure
+location: https://www.meta.com/nl-nl/experiences/meownet/1196298696890609/
+reporting-endpoints: coop_report="https://www.facebook.com/browser_reporting/coop/?minimize=0", coep_report="https://www.facebook.com/browser_reporting/coep/?minimize=0"
+report-to: {"max_age":2592000,"endpoints":[{"url":"https:\/\/www.facebook.com\/browser_reporting\/coop\/?minimize=0"}],"group":"coop_report","include_subdomains":true}, {"max_age":86400,"endpoints":[{"url":"https:\/\/www.facebook.com\/browser_reporting\/coep\/?minimize=0"}],"group":"coep_report"}
+cross-origin-embedder-policy-report-only: require-corp;report-to="coep_report"
+cross-origin-opener-policy: same-origin-allow-popups
+origin-agent-cluster: ?1
+x-fb-request-id: ATBRwifVSCL_9CQKC4W9n7j
+strict-transport-security: max-age=31536000; preload; includeSubDomains
+content-type: text/html; charset="utf-8"
+x-fb-debug: YM9tK5kJRegCk4bqI87plexl0Lal626EVMH0FESl8rLDgnconzCZDDxB53BjWpoVxjhJq+QQeREcLdjD4eeiAw==
+content-length: 0
+date: Wed, 16 Dec 2026 02:42:58 GMT
+x-fb-connection-quality: GOOD; q=0.7, rtt=60, rtx=0, c=10, mss=1228, tbw=4201, tp=-1, tpl=-1, uplat=249, ullat=0
+alt-svc: h3=":443"; ma=86400
+
+HTTP/2 200 
+vary: Accept-Encoding
+content-encoding: zstd
+set-cookie: locale=nl_NL; expires=Wed, 23-Dec-2026 02:42:58 GMT; Max-Age=604800; path=/; domain=.www.meta.com; secure
+accept-ch-lifetime: 4838400
+accept-ch: viewport-width,dpr,Sec-CH-Prefers-Color-Scheme,Sec-CH-UA-Full-Version-List,Sec-CH-UA-Platform-Version,Sec-CH-UA-Model
+reporting-endpoints: coop_report="https://www.facebook.com/browser_reporting/coop/?minimize=0", coep_report="https://www.facebook.com/browser_reporting/coep/?minimize=0", default="https://www.meta.com/ajax/comet_error_reports/?device_level=unknown&brsid=7719726879486270645&comet_app_key=18&cpp=C3&cv=1059265014&st=1797388978631", permissions_policy="https://www.meta.com/ajax/comet_error_reports/"
+report-to: {"max_age":2592000,"endpoints":[{"url":"https:\/\/www.facebook.com\/browser_reporting\/coop\/?minimize=0"}],"group":"coop_report","include_subdomains":true}, {"max_age":86400,"endpoints":[{"url":"https:\/\/www.facebook.com\/browser_reporting\/coep\/?minimize=0"}],"group":"coep_report"}, {"max_age":259200,"endpoints":[{"url":"https:\/\/www.meta.com\/ajax\/comet_error_reports\/?device_level=unknown&brsid=7719726879486270645&comet_app_key=18&cpp=C3&cv=1059265014&st=1797388978631"}]}, {"max_age":21600,"endpoints":[{"url":"https:\/\/www.meta.com\/ajax\/comet_error_reports\/"}],"group":"permissions_policy"}
+x-frame-options: DENY
+content-security-policy: default-src 'self' *.facebook.com;script-src 'self' 'nonce-ZH8efFak' *.fbcdn.net *.oculus.com www.meta.com/3ds2/ddc/ www.meta.com/3ds2/challenge_complete/ 'unsafe-eval' gw.conversionsapigateway.com;style-src 'self' 'unsafe-inline' data: *.fbcdn.net 'unsafe-eval' *.oculus.com www.meta.com/3ds2/ddc/ www.meta.com/3ds2/challenge_complete/;connect-src blob: *.fbcdn.net www.meta.com *.www.meta.com wss://gateway.www.meta.com *.facebook.com/tr/ *.facebook.com/tr *.facebook.com/parallel-pxl/ *.facebook.com/parallel-pxl graph.facebook.com/pdl_attribution/ secure.facebook.com/payments/generate_token *.oculus.com www.meta.com/3ds2/ddc/ www.meta.com/3ds2/challenge_complete/ gw.conversionsapigateway.com demo-1.conversionsapigateway.com;font-src data: *.fbcdn.net *.oculus.com www.meta.com/3ds2/ddc/ www.meta.com/3ds2/challenge_complete/;img-src 'self' blob: data: *.fbcdn.net *.fbsbx.com *.oculuscdn.com *.facebook.com/tr/ *.facebook.com/tr *.facebook.com/parallel-pxl/ *.facebook.com/parallel-pxl *.cdninstagram.com about.fb.com *.oculus.com www.meta.com/3ds2/ddc/ www.meta.com/3ds2/challenge_complete/ gw.conversionsapigateway.com;media-src blob: data: lookaside.fbsbx.com *.fbcdn.net *.cdninstagram.com *.oculuscdn.com;child-src blob: data: *.fbcdn.net;frame-src data: *.fbcdn.net *.facebook.com/tr/ *.facebook.com/tr *.facebook.com/parallel-pxl/ *.facebook.com/parallel-pxl www.facebook.com/plugins/wearables_social_context www.facebook.com/plugins/video.php www.meta.com/common/ *.www.meta.com/common/ *.fbsbx.com/ www.meta.com/tealium/ *.www.meta.com/tealium/ www.meta.com/payments/ *.www.meta.com/payments/ *.fbthirdpartypixel.com *.oculus.com www.meta.com/3ds2/ddc/ www.meta.com/3ds2/challenge_complete/ centinelapi.cardinalcommerce.com centinelapistag.cardinalcommerce.com client.cardinaltrusted.com cas.client.cardinaltrusted.com gw.conversionsapigateway.com https://www.affirm.com https://www.affirm.ca https://sandbox.affirm.com https://osm.klarnaservices.com https://www.klarna.com https://www.payments.klarna.com https://payments.klarna.com *.klarna.com;manifest-src 'self' data:;object-src 'self' data:;worker-src blob: data: *.fbcdn.net *.meta.com/static_resources/webworker_v1/init_script/ *.meta.com/static_resources/webworker/init_script/ *.meta.com/static_resources/sharedworker/init_script/;block-all-mixed-content;upgrade-insecure-requests;report-uri https://www.facebook.com/csp/reporting/?m=c&minimize=0;
+document-policy: force-load-at-top
+document-policy: include-js-call-stacks-in-crash-reports
+permissions-policy: accelerometer=(self "https://glasseson-pd.fbsbx.com"), attribution-reporting=(), autoplay=(), bluetooth=(), camera=(self "https://glasseson-pd.fbsbx.com"), ch-device-memory=(), ch-downlink=(), ch-dpr=(), ch-ect=(), ch-rtt=(), ch-save-data=(), ch-ua-arch=(), ch-ua-bitness=(), ch-viewport-height=(), ch-viewport-width=(), ch-width=(), clipboard-read=(), clipboard-write=(self), compute-pressure=(), display-capture=(), encrypted-media=(), fullscreen=(self "https://*.fbsbx.com" "https://play.vidyard.com"), gamepad=(self), geolocation=(self), gyroscope=(self "https://glasseson-pd.fbsbx.com"), hid=(), idle-detection=(), interest-cohort=(), keyboard-map=(), local-fonts=(), magnetometer=(self "https://glasseson-pd.fbsbx.com"), microphone=(self), midi=(), otp-credentials=(), payment=(), picture-in-picture=(), private-state-token-issuance=(), publickey-credentials-get=(), screen-wake-lock=(), serial=(), shared-storage=(), shared-storage-select-url=(), private-state-token-redemption=(), usb=(), unload=(self), window-management=(), xr-spatial-tracking=();report-to="permissions_policy"
+cross-origin-resource-policy: same-origin
+cross-origin-embedder-policy-report-only: require-corp;report-to="coep_report"
+cross-origin-opener-policy: same-origin-allow-popups
+pragma: no-cache
+cache-control: private, no-cache, no-store, must-revalidate
+expires: Sat, 01 Jan 2000 00:00:00 GMT
+x-content-type-options: nosniff
+x-xss-protection: 0
+origin-agent-cluster: ?1
+x-fb-request-id: AzXyprX9fPj7CNStqRHBWZR
+strict-transport-security: max-age=31536000; preload; includeSubDomains
+content-type: text/html; charset="utf-8"
+x-fb-debug: bTZ/9AxAwVaC4RIeo0AYD8s64jvByciBzLSaRxtETIBbb2CkjNOSt9WwsI+99IWwKFYHv91iBEDS0kDWRmYGMQ==
+date: Wed, 16 Dec 2026 02:42:58 GMT
+x-fb-connection-quality: GOOD; q=0.7, rtt=66, rtx=0, c=10, mss=1228, tbw=5237, tp=-1, tpl=-1, uplat=566, ullat=0
+alt-svc: h3=":443"; ma=86400
+

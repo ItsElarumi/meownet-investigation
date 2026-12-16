@@ -1,0 +1,6 @@
+HTTP/1.1 200 OK
+Content-Length: 2634
+Content-Type: application/rdap+json
+Access-Control-Allow-Origin: *
+Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+

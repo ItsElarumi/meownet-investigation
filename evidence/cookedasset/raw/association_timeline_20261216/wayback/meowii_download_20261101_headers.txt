@@ -1,0 +1,41 @@
+HTTP/2 200 
+server: nginx
+date: Wed, 16 Dec 2026 12:03:18 GMT
+content-type: text/html; charset=utf-8
+x-archive-orig-date: Sun, 01 Nov 2026 18:21:30 GMT
+x-archive-orig-transfer-encoding: chunked
+x-archive-orig-connection: keep-alive
+x-archive-orig-cache-control: private, no-cache, no-store, max-age=0, must-revalidate
+x-archive-orig-nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+x-archive-orig-link: </_next/static/media/1e41be92c43b3255-s.p.woff2>; rel=preload; as="font"; crossorigin=""; type="font/woff2", </meownet-icon.svg>; rel=preload; as="image"
+x-archive-orig-vary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch, Accept-Encoding
+x-archive-orig-cf-cache-status: DYNAMIC
+x-archive-orig-content-signature: key-id=KEY:RSA:p1.rec.net;data=bUQvyWNMHomFNVIgqh5u/InwnNTFABavptmXLpBFiI7iGLKhCEVzYLy9iwNNTWuORb3tc764LTBHp1s07jC4OHEPYUE0NiAZ1sHgOL/wwO1Eo0HNloBtIZRdEYqiRlJx6pC/LT5xTjq7u01qJxJiDj5i4py6kIz8Za+acmyjt7vFSnAvBbtGJh4OwKGDjstmJvu/87wbdkXS8vs1th3zaUBSA6sLLI/NBKE442bHJ/rd+XoGMQDqv2eExEa15NsGVQExbYqCkgSh9Jiw5QACexs5LIQia6lSR/j5SInjWrhntjXCNeX7+y+9fMMV0b5cByNNXqjj+xTgeufahFMJMg==
+x-archive-orig-report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=Omyq6U1VyMNyFL91XljtAZlHTW8DtVgRbiZi5wGj6y1Rf%2Bt81yQqjp4z72AIZ9MC4KIV6MZ0TYRwjQiLoKknEpVBIqO5Zd%2FewkFzmNOJmuA960TUi52FuIA1Dio%3D"}]}
+content-encoding: gzip
+x-archive-orig-server: cloudflare
+x-archive-orig-cf-ray: a53ceb669ee51598-SJC
+cache-control: max-age=1800
+accept-ranges: bytes
+memento-datetime: Sun, 01 Nov 2026 18:21:30 GMT
+link: <https://meowii.app/download>; rel="original", <https://web.archive.org/web/timemap/link/https://meowii.app/download>; rel="timemap"; type="application/link-format", <https://web.archive.org/web/https://meowii.app/download>; rel="timegate"
+content-security-policy: default-src 'self' 'unsafe-eval' 'unsafe-inline' data: blob: archive.org web.archive.org web-static.archive.org wayback-api.archive.org athena.archive.org analytics.archive.org pragma.archivelab.org wwwb-events.archive.org
+x-archive-src: spn2-20261101192611/spn2-20261101154053-wwwb-cdxredis0.us.archive.org-8000.warc.gz
+server-timing: captures_list;dur=0.423216, exclusion.robots;dur=0.032537, exclusion.robots.policy;dur=0.025597, esindex;dur=0.006355, cdx.remote;dur=61.806888, LoadShardBlock;dur=658.095052, PetaboxLoader3.datanode;dur=306.429881, Locations.resolve;dur=239.280695, load_resource;dur=237.212209
+x-app-server: wwwb-app265-dc8
+x-ts: 200
+x-tr: 987
+server-timing: TR;dur=0,Tw;dur=3736,Tc;dur=15
+set-cookie: wb-p-SERVER=wwwb-app265; path=/
+cache-control: private
+x-location: All
+x-as: 2856
+x-rl: 0
+x-na: 0
+x-page-cache: MISS
+server-timing: MISS
+x-nid: British Telecommunications Limited
+referrer-policy: no-referrer-when-downgrade
+permissions-policy: interest-cohort=()
+x-sd: 0
+

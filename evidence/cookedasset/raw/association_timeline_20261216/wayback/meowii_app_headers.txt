@@ -1,0 +1,21 @@
+HTTP/2 200 
+server: nginx
+date: Wed, 16 Dec 2026 11:53:19 GMT
+content-type: application/json
+server-timing: exclusion.robots;dur=0.158953, exclusion.robots.policy;dur=0.129343, esindex;dur=0.020293
+x-app-server: wwwb-app207-dc8
+x-ts: 200
+x-tr: 52515
+server-timing: TR;dur=0,Tw;dur=4925,Tc;dur=1
+set-cookie: wb-cdx-SERVER=wwwb-app207; path=/
+x-location: cdx
+x-rl: 0
+x-na: 0
+x-page-cache: BYPASS
+server-timing: BYPASS
+x-nid: British Telecommunications Limited
+referrer-policy: no-referrer-when-downgrade
+permissions-policy: interest-cohort=()
+x-sd: 0
+x-be: wb_cdx_pygwb
+

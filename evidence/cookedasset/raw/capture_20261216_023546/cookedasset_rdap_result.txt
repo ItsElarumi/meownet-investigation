@@ -1,0 +1,6 @@
+HTTP status: 200
+Final URL: https://rdap.verisign.com/com/v1/domain/cookedasset.com
+Content type: application/rdap+json
+Remote IP: 192.81.185.30
+Downloaded bytes: 2634
+Exit status: 0

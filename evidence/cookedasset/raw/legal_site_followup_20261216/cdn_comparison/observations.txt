@@ -1,0 +1,42 @@
+CDN comparison capture
+UTC: 2026-12-16 09:59:47
+
+========================================
+cdn.cookedasset.com
+========================================
+
+[DNS A]
+{"Status":3,"TC":false,"RD":true,"RA":true,"AD":false,"CD":false,"Question":[{"name":"cdn.cookedasset.com.","type":1}],"Authority":[{"name":"cookedasset.com.","type":6,"TTL":1800,"data":"benedict.ns.cloudflare.com. dns.cloudflare.com. 2421552626 10000 2400 604800 1800"}],"Comment":"Response from 108.162.195.205."}
+[DNS AAAA]
+{"Status":3,"TC":false,"RD":true,"RA":true,"AD":false,"CD":false,"Question":[{"name":"cdn.cookedasset.com.","type":28}],"Authority":[{"name":"cookedasset.com.","type":6,"TTL":1800,"data":"benedict.ns.cloudflare.com. dns.cloudflare.com. 2421552626 10000 2400 604800 1800"}],"Comment":"Response from 108.162.195.205."}
+[HTTP HEAD]
+curl: (6) Could not resolve host: cdn.cookedasset.com
+
+Final URL: https://cdn.cookedasset.com/
+HTTP status: 000
+Remote IP: 
+
+========================================
+cdn.meowii.app
+========================================
+
+[DNS A]
+{"Status":0,"TC":false,"RD":true,"RA":true,"AD":false,"CD":false,"Question":[{"name":"cdn.meowii.app.","type":1}],"Answer":[{"name":"cdn.meowii.app.","type":1,"TTL":300,"data":"104.26.15.175"},{"name":"cdn.meowii.app.","type":1,"TTL":300,"data":"172.67.69.245"},{"name":"cdn.meowii.app.","type":1,"TTL":300,"data":"104.26.14.175"}],"Comment":"Response from 162.159.44.205."}
+[DNS AAAA]
+{"Status":0,"TC":false,"RD":true,"RA":true,"AD":false,"CD":false,"Question":[{"name":"cdn.meowii.app.","type":28}],"Authority":[{"name":"meowii.app.","type":6,"TTL":1800,"data":"benedict.ns.cloudflare.com. dns.cloudflare.com. 2422172431 10000 2400 604800 1800"}],"Comment":"Response from 172.64.35.205."}
+[HTTP HEAD]
+HTTP/2 404 
+date: Wed, 16 Dec 2026 09:59:48 GMT
+content-type: text/plain;charset=UTF-8
+server: cloudflare
+cf-cache-status: DYNAMIC
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=6O0dVMtlbuKrvXHWpkVHRGCxwMAw7p7YI0PR9EAsdAjSJRL4WAEd5BDZjXsF5o6Y97A8X8p78Y9WUlUvWhfAJESpYnmCX4L0ec53Pns6ivZuCdcabqvAwh9BkHeg7Vty"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+content-signature: key-id=KEY:RSA:p1.rec.net;data=bUQvyWNMHomFNVIgqh5u/InwnNTFABavptmXLpBFiI7iGLKhCEVzYLy9iwNNTWuORb3tc764LTBHp1s07jC4OHEPYUE0NiAZ1sHgOL/wwO1Eo0HNloBtIZRdEYqiRlJx6pC/LT5xTjq7u01qJxJiDj5i4py6kIz8Za+acmyjt7vFSnAvBbtGJh4OwKGDjstmJvu/87wbdkXS8vs1th3zaUBSA6sLLI/NBKE442bHJ/rd+XoGMQDqv2eExEa15NsGVQExbYqCkgSh9Jiw5QACexs5LIQia6lSR/j5SInjWrhntjXCNeX7+y+9fMMV0b5cByNNXqjj+xTgeufahFMJMg==
+cf-ray: a6acd65f1851c418-LHR
+
+
+Final URL: https://cdn.meowii.app/
+HTTP status: 404
+Remote IP: 172.67.69.245
+

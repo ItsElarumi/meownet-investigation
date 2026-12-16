@@ -1,0 +1,25 @@
+Collection directory: /data/data/com.termux/files/home/meownet-investigation/evidence/cookedasset/raw/capture_20261216_023546
+Collection timestamp: 2026-12-16 02:35:50 UTC
+
+Files:
+collection_info.txt
+dns_results.txt
+cookedasset_root_http_result.txt
+cookedasset_root_http_headers.txt
+cookedasset_root_https_result.txt
+cookedasset_root_https_headers.txt
+historical_legal_page_result.txt
+historical_legal_page_headers.txt
+altlabvr_meownet_listing_result.txt
+altlabvr_meownet_listing_headers.txt
+altlabvr_meownet_listing_body.txt
+current_meownet_privacy_result.txt
+current_meownet_privacy_headers.txt
+current_meownet_privacy_body.txt
+wayback_cdx_result.txt
+wayback_cdx_headers.txt
+wayback_cdx_body.txt
+cookedasset_rdap_result.txt
+cookedasset_rdap_headers.txt
+cookedasset_rdap_body.txt
+collection_index.txt

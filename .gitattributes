@@ -1,0 +1,9 @@
+# Preserve raw research captures exactly as collected.
+evidence/cookedasset/raw/** -text -whitespace
+
+# Preserve whitespace in derived source-extraction outputs.
+evidence/cookedasset/analysis/legal_site_comparison/*.txt -whitespace
+evidence/cookedasset/analysis/store_metadata_extraction.txt -whitespace
+
+# Preserve DNS command output formatting.
+evidence/dns/*.txt -whitespace

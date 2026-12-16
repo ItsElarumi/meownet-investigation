@@ -1,0 +1,7 @@
+curl: (6) Could not resolve host: cookedasset.com
+HTTP status: 000
+Final URL: http://cookedasset.com/
+Content type: 
+Remote IP: 
+Downloaded bytes: 0
+Exit status: 6

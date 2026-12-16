@@ -1,0 +1,16 @@
+HTTP/2 200 
+content-type: text/html; charset=utf-8
+server: nginx/1.31.11
+date: Wed, 16 Dec 2026 02:43:00 GMT
+content-encoding: gzip
+x-frame-options: DENY
+x-content-type-options: nosniff
+referrer-policy: same-origin
+cross-origin-opener-policy: same-origin
+vary: Accept-Encoding
+x-cache: Miss from cloudfront
+via: 1.1 19f569e782b5b925c41d8bc4e292cc7a.cloudfront.net (CloudFront)
+x-amz-cf-pop: AMS1-P1
+alt-svc: h3=":443"; ma=86400
+x-amz-cf-id: 6ctpkTZ6ybU10X9e9hJDwHTZxz2pKdAo1KrscMheJOs0-kv4He1KYA==
+

@@ -1,0 +1,46 @@
+HTTP/2 200 
+server: nginx
+date: Wed, 16 Dec 2026 02:41:05 GMT
+content-type: text/html
+x-archive-orig-date: Wed, 03 Jun 2026 08:13:49 GMT
+x-archive-orig-transfer-encoding: chunked
+x-archive-orig-connection: close
+x-archive-orig-report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=pMVPFANtBNBE4zOPAl2yyxh89%2F%2BgXkej91GdLAjUrAD%2B8fu%2FMCqkIoZEwcES5SmWROtVDPDTkCtGMWFoZ7n4VkFAELAHJQ6Ob6y9iUrOTGxUUF3CQhTYrjFxi8pxZSu6YaJBUWwpc9E%3D"}]}
+x-archive-orig-server-timing: cfCacheStatus;desc="DYNAMIC"
+x-archive-orig-server-timing: cfEdge;dur=21,cfOrigin;dur=436
+x-archive-orig-last-modified: Tue, 26 May 2026 20:27:55 GMT
+x-archive-orig-permissions-policy: geolocation=(), microphone=(), camera=()
+x-archive-orig-referrer-policy: strict-origin-when-cross-origin
+x-archive-orig-server: cloudflare
+x-archive-orig-x-content-type-options: nosniff
+x-archive-orig-x-frame-options: SAMEORIGIN
+x-archive-orig-cf-cache-status: DYNAMIC
+x-archive-orig-vary: accept-encoding
+x-archive-orig-nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+content-encoding: zstd
+x-archive-orig-cf-ray: a05d3d9fadc476eb-SEA
+x-archive-orig-alt-svc: h3=":443"; ma=86400
+cache-control: max-age=1800
+accept-ranges: bytes
+memento-datetime: Wed, 03 Jun 2026 08:13:49 GMT
+link: <https://legal.cookedasset.com/terms.html>; rel="original", <https://web.archive.org/web/timemap/link/https://legal.cookedasset.com/terms.html>; rel="timemap"; type="application/link-format", <https://web.archive.org/web/https://legal.cookedasset.com/terms.html>; rel="timegate"
+content-security-policy: default-src 'self' 'unsafe-eval' 'unsafe-inline' data: blob: archive.org web.archive.org web-static.archive.org wayback-api.archive.org athena.archive.org analytics.archive.org pragma.archivelab.org wwwb-events.archive.org
+x-archive-src: SPNOUTLINKS-20260603024021760-00028-zeno-k8s-spn-outlinks-71/SPNOUTLINKS-20260603064320923-00033-zeno-k8s-spn-outlinks-crawl.warc.gz
+server-timing: captures_list;dur=0.385225, exclusion.robots;dur=0.035935, exclusion.robots.policy;dur=0.027385, esindex;dur=0.006760, cdx.remote;dur=9.891631, LoadShardBlock;dur=383.126783, Locations.resolve;dur=215.942860, PetaboxLoader3.datanode;dur=235.181378, load_resource;dur=159.386124
+x-app-server: wwwb-app220-dc8
+x-ts: 200
+x-tr: 570
+server-timing: TR;dur=0,Tw;dur=1781,Tc;dur=3
+set-cookie: wb-p-SERVER=wwwb-app220; path=/
+cache-control: private
+x-location: All
+x-as: 49981
+x-rl: 0
+x-na: 0
+x-page-cache: MISS
+server-timing: MISS
+x-nid: WorldStream B.V.
+referrer-policy: no-referrer-when-downgrade
+permissions-policy: interest-cohort=()
+x-sd: 0
+

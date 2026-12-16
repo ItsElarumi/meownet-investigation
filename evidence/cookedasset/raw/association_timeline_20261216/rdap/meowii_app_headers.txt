@@ -1,0 +1,14 @@
+HTTP/2 200 
+server: Jetty(12.1.15)
+date: Wed, 16 Dec 2026 11:48:29 GMT
+vary: Accept-Encoding
+content-security-policy: default-src 'self'; object-src 'none'; base-uri 'self';
+x-content-type-options: nosniff
+x-frame-options: DENY
+content-type: application/rdap+json; charset=utf-8
+access-control-allow-origin: *
+content-length: 5798
+set-cookie: GCLB="6a3abcf655d90727"; Max-Age=3600; Path=/; HttpOnly
+via: 1.1 google
+alt-svc: h3=":443"; ma=2592000
+

@@ -1,0 +1,7 @@
+curl: (6) Could not resolve host: legal.cookedasset.com
+HTTP status: 000
+Final URL: https://legal.cookedasset.com/index.html
+Content type: 
+Remote IP: 
+Downloaded bytes: 0
+Exit status: 6

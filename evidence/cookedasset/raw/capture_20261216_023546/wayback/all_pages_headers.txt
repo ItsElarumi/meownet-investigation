@@ -1,0 +1,22 @@
+HTTP/2 200 
+server: nginx
+date: Wed, 16 Dec 2026 02:40:14 GMT
+content-type: application/json
+server-timing: exclusion.robots;dur=0.133569, exclusion.robots.policy;dur=0.116595, esindex;dur=0.012985
+x-app-server: wwwb-app23-dc6
+x-ts: 200
+x-tr: 149
+server-timing: TR;dur=0,Tw;dur=0,Tc;dur=1
+set-cookie: wb-cdx-nomatch-SERVER=wwwb-app23; path=/
+x-location: cdx
+x-rl: 0
+x-na: 0
+x-page-cache: BYPASS
+server-timing: BYPASS
+x-nid: WorldStream B.V.
+referrer-policy: no-referrer-when-downgrade
+permissions-policy: interest-cohort=()
+x-sd: 0
+x-be: wb_cdx_pygwb_nomatch
+content-encoding: gzip
+

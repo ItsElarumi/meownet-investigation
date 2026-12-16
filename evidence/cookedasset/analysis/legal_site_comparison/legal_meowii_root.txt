@@ -1,0 +1,57 @@
+SOURCE FILE: legal_meowii_root_body.html
+
+METADATA
+META None: 
+META viewport: width=device-width, initial-scale=1.0
+META description: Cookedasset — building immersive VR experiences for Meta Quest.
+TITLE:
+LINK stylesheet: styles.css
+
+PAGE TEXT
+Cookedasset
+C
+Cookedasset
+
+Home
+Terms
+Privacy
+Contact
+
+Built for Meta Quest
+
+[H1] 
+Immersive worlds,
+
+cooked just right.
+
+Cookedasset crafts VR experiences designed from the ground up for Meta Quest. Drop in, link your headset, and play — no extra accounts, no friction.
+
+What we do
+Privacy Policy
+
+VR
+
+[H3] 
+Native to Quest
+
+Every title is built for the Quest platform — optimized rendering, hand tracking, and seamless social play.
+
+ID
+
+[H3] 
+Sign in with Meta
+
+Your Meta account becomes your in-game identity. No passwords, no separate sign-ups.
+
+LK
+
+[H3] 
+Privacy first
+
+We collect the minimum data we need to make accounts work, and we tell you exactly what that is.
+
+© 2026 Cookedasset. All rights reserved.
+
+Terms of Service
+Privacy Policy
+[email protected]

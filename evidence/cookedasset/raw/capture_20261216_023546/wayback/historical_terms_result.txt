@@ -1,0 +1,3 @@
+HTTP: 200
+Final URL: https://web.archive.org/web/20260603081349id_/https://legal.cookedasset.com/terms.html
+Bytes: 4555

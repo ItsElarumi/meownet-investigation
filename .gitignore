@@ -1,0 +1,21 @@
+# Large source recordings
+/meownet-audio.wav
+/meownet-investigation.mp3
+
+# Separate Whisper source/build repository
+/whisper.cpp/
+
+# Temporary and editor files
+*.tmp
+*.swp
+*~
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Documentary transcript retained locally, not published
+/transcripts/
+
+# Local backup copies
+*.bak

@@ -1,0 +1,26 @@
+HTTP/2 200 
+date: Wed, 16 Dec 2026 02:42:59 GMT
+content-type: text/html; charset=utf-8
+alt-svc: h3=":443"; ma=86400
+cache-control: private, no-store, no-cache, must-revalidate
+referrer-policy: no-referrer-when-downgrade
+referrer-policy: strict-origin-when-cross-origin
+server: cloudflare
+set-cookie: _nss=1; path=/; secure; HttpOnly; SameSite=Strict
+strict-transport-security: max-age=31536000; includeSubDomains
+vary: Accept-Encoding
+vary: Accept-Encoding
+vary: X-Requested-With
+x-content-type-options: nosniff
+x-content-type-options: nosniff
+x-frame-options: SAMEORIGIN
+x-frame-options: SAMEORIGIN
+x-powered-by: Nette Framework 3
+x-xss-protection: 1; mode=block
+cf-cache-status: BYPASS
+speculation-rules: "/cdn-cgi/speculation"
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=x6s0nVkZtFR69kFHMzvKcHwiQhfEpMgi0HyvMYh%2F176pXf0fPnWedBT9NaWHSDiJBA2%2B1%2FHL35cnPnlPrjCmwQ%2FLKovyMDOhaqEcSV4MyD5Dc7GVfvBFovVy4XDG5rWAOII%3D"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+content-encoding: gzip
+cf-ray: a6aa5680aea3fb9d-AMS
+
