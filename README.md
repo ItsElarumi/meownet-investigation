@@ -9,7 +9,8 @@
 
 ## RESEARCH DOCUMENTS
 
-- [Investigation report](INVESTIGATION_REPORT.md) — consolidated findings, limitations and unanswered questions.
+- [Investigation report](INVESTIGATION_REPORT.md) — public-record findings, limitations and unanswered questions.
+- [Windows client host investigation](HOST_INVESTIGATION_REPORT.md) — supplemental examination of the 16–17 December 2026 Windows installation, Defender events, launcher activity, loaded modules and network capture.
 - [Claims and evidence matrix](CLAIMS_AND_EVIDENCE.md) — proposition-by-proposition support and confidence.
 - [Investigation methodology](METHODOLOGY.md) — collection, evidence classification and research standards.
 - [Evidence integrity report](INTEGRITY_REPORT.md) — SHA-256 verification results and documented discrepancies.
@@ -26,7 +27,6 @@ A related documentary concerning MeowNet and the subject of this investigation.
 **Attribution:** This video is independently published. Elarumi Research does not claim ownership, authorship or production of the documentary.
 
 ---
-
 
 > **Fuck the idea that players should simply accept whatever they are given.**
 >
